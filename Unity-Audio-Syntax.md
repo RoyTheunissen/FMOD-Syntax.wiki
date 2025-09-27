@@ -68,6 +68,22 @@ If you follow this convention, and then select one or more Audio Clips, you can 
 
 # Loading Audio Events via Addressables
 
+> [!TIP]
+> If you intend to use Addressables to load groups of Audio Events, add the Addressables package _before_ setting up Audio Syntax. This way the Setup Wizard knows you intend to use the system and will guide you accordingly.
+
+Audio Syntax supports loading Audio Events via Addressables. This is a more scalable approach and is recommended for larger projects. The way Audio Event loading works is particularly relevant when playing Audio Events via code, because the Audio Event then needs to be loaded in some explicit way. Normally it would load this via `Resources`, but if you have the `Addressables` package in your project it will use that instead.
+
+The system will automatically cache Audio Event addresses in the Unity Audio Syntax Settings asset whenever you build your Addressables. This allows the system to know which Audio Event paths correspond to which address, and lets them be loaded asynchronously at runtime. This system works automatically, you don't need to do anything other than commit the Unity Audio Syntax Settings asset to version control too if you rebuild your Addressables.
+
+You can view the mapping from Audio Events to Addresses in your Unity Audio Syntax Settings asset (accessible via the `Audio Syntax/Unity Audio Syntax Settings` menu option).
+
+<img width="631" height="385" alt="image" src="https://github.com/user-attachments/assets/bdd7b3e4-e3d7-46a5-a896-42ce819569b3" />
+
+Then, when you play an Audio Event and it was not loaded, it will be loaded asynchronously via its address and play as soon as it is done loading. Note that this will produce a noticeable delay. You should instead create a [Group](https://docs.unity3d.com/Packages/com.unity.addressables@1.18/manual/Groups.html) and load the entire group up front, _before_ it is needed. You can use [Labels](https://docs.unity3d.com/Packages/com.unity.addressables@1.18/manual/Labels.html) for this.
+
+Managing this is _up to you_. Please see the [Addressables documentation](https://docs.unity3d.com/Packages/com.unity.addressables@1.18/manual/index.html) for more information on how all this works.
+
+
 # Generating code for accessing Audio Events
 
 Use the `Audio Syntax > Generate Audio Code` menu option and code will be generated in the specified folder / namespace that lets you access the Audio Events from code. See: [How To Use](https://github.com/RoyTheunissen/FMOD-Syntax/tree/feature/unity-audio-syntax-system#how-to-use) on the main Read Me file.

@@ -11,9 +11,13 @@ There is one unified setup flow for `Audio Syntax`, and it will let you decide w
 
 Access the _Setup Wizard_ via the `Audio Syntax > Setup Wizard` menu.
 
+<img width="399" height="209" alt="image" src="https://github.com/user-attachments/assets/80582a2f-60f0-4d8d-ac00-e32effac981b" />
+
 All of the settings that are relevant to `FMOD Syntax` are relevant to `Unity Audio Syntax` as well and reside in a `AudioSyntaxSettings` Scriptable Object.
 
 `Unity Audio Syntax` also has settings that unique to that system, and some of them are serialized references that need to be accessed at runtime. Because of that, `Unity Audio Syntax` has _its own settings file_ that **must be accessible via the Resources folder**. The _Setup Wizard_ guides you through the process of setting this up.
+
+<img width="644" height="715" alt="image" src="https://github.com/user-attachments/assets/ffd368b3-2dfb-4afd-b4ac-474ac9cae809" />
 
 # General Workflow
 
@@ -33,15 +37,31 @@ There are various types of Audio Events and ways to define them. Let's go over t
 
 ## One-Off Audio Events
 
-TODO
+Most Audio Events are supposed to only play once and are fire-and-forget. These are called One-Offs and you create them via `Create > Audio > Event (One-Off)`.
+
+They may be fired in quick succession so they offer some useful features for randomization such as selecting an Audio Clip randomly or randomizing the pitch / volume.
+
+<img width="492" height="353" alt="image" src="https://github.com/user-attachments/assets/93ce30a7-5720-4763-ace5-fb8b153f8d80" />
 
 ## Looping Audio Events
 
-TODO
+Some Audio Events, like music, are expected to keep playing until you tell them to stop. These are called Loops and you create them via `Create > Audio > Event (Looping)`.
+
+When you play them, you should cache the `Playback` instance that is returned, and call `Stop` or `FadeOut` on it when you are done with it, and `Cleanup` in `OnDestroy` in case the `MonoBehaviour` that owns the loop is suddenly destroyed, such as when the scene is exited.
+
+Note that you can also define Start and End audio. These are basically one-offs that happen automatically when the loop starts or ends, instead of having to define separate events for that.
+
+<img width="495" height="381" alt="image" src="https://github.com/user-attachments/assets/a80193c1-1b61-4dd4-809f-7f3d998585c8" />
 
 ## Create Audio Events automatically from Audio Clips
 
-TODO
+Often you import a bunch of Audio Clips into your project, and then you want to create corresponding Audio Events for them. If you're consistent with your folder structure and naming conventions, then Audio Syntax can do a lot of this work automatically for you.
+
+If your Audio Clips are located in a folder such as `_Game/Audio/Player/Jump.wav` then you might want to create a config in `_Game/Configs/Audio/Events/Player/Jump.asset`. If you make sure that `Audio Clip Folders Mirror Event Folders` is enabled in your `Unity Audio Syntax Settings` file and specify `_Game/Audio` as the root folder for audio clips, then it will be able to infer the correct path for newly created Audio Events.
+
+Furthermore, if you name your Audio Clips that belong to the same event with the same name but a different number suffix, such as `Jump_01` and `Jump_02`, then Audio Syntax can automatically infer that these two Audio Clips both belong to one Audio Event called `Jump`.
+
+If you follow this convention, and then select one or more Audio Clips, you can select `Create / Audio / Events From Selected Clips` and Audio Events will be created for the selected Audio Clips, in the appropriate folder. If you do not have a mirrored folder structure, you can still use this feature, but the Audio Events will be created in the root Audio Event folder and you must move them manually.
 
 # Loading Audio Events via Addressables
 

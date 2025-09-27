@@ -63,8 +63,11 @@ Furthermore, if you name your Audio Clips that belong to the same event with the
 
 If you follow this convention, and then select one or more Audio Clips, you can select `Create / Audio / Events From Selected Clips` and Audio Events will be created for the selected Audio Clips, in the appropriate folder. If you do not have a mirrored folder structure, you can still use this feature, but the Audio Events will be created in the root Audio Event folder and you must move them manually.
 
+> [!IMPORTANT]  
+> Audio Events must always be a child of the specified Audio Event Root Folder. This is necessary for Audio Syntax to be able to infer a Path for the event. For example: for an Audio Event specified in `_Game/Configs/Audio/Events/Player/Jump` we want the path to be `Player/Jump`, so we need to tell the system that the Audio Event Root Folder is `_Game/Configs/Audio/Events`.
+
 # Loading Audio Events via Addressables
 
 # Generating code for accessing Audio Events
 
-TODO
+Use the `Audio Syntax > Generate Audio Code` menu option and code will be generated in the specified folder / namespace that lets you access the Audio Events from code. See: [How To Use](https://github.com/RoyTheunissen/FMOD-Syntax/tree/feature/unity-audio-syntax-system#how-to-use) on the main Read Me file.

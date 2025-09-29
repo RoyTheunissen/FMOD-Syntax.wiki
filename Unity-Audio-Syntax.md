@@ -106,11 +106,43 @@ Use the `Audio Syntax > Generate Audio Code` menu option and code will be genera
 
 # Timeline Events
 
-TO DO
+> [!TIP]
+> It's highly recommended that you use [Scriptable Object Collection](https://github.com/brunomikoski/ScriptableObjectCollection) to manage your Scriptable Object assets.
+
+If you use [Scriptable Object Collection](https://github.com/brunomikoski/ScriptableObjectCollection) then you create a collection using `ScriptableObject Collection/Collections/Audio Syntax/Create Audio Timeline Event ID Collection`, and you can create the timeline event ID's from there.
+
+<img width="408" height="506" alt="image" src="https://github.com/user-attachments/assets/160d75ed-9cad-45bf-b64d-18ccefb99396" />
+
+Otherwise you create individual tags using `Create > Audio > Timeline Event ID`
+
+***
+
+You can now add the specified Timeline Event to Audio Events via their configs. You add them at a specific time in a specific Audio Clip, and then when the Audio Event is played, the Playback instance is notified when the event is reached, which you can subscribe to by calling `AddTimelineEventHandler` and specifying the ID of the timeline event you're interested in.
+
+This is useful when you want to make certain things happen in synch with the audio.
+
+<img width="511" height="371" alt="image" src="https://github.com/user-attachments/assets/f2f70f95-d21c-450f-84b0-1d8b68c16deb" />
 
 # Tags
 
+> [!TIP]
+> It's highly recommended that you use [Scriptable Object Collection](https://github.com/brunomikoski/ScriptableObjectCollection) to manage your Scriptable Object assets. For tags you can also enable the optional `USE_COLLECTION_ITEM_PICKER_FOR_TAGS` scripting define symbol and then you can use a nice picker for the tags instead of the regular serialized field.
 
+
+If you use [Scriptable Object Collection](https://github.com/brunomikoski/ScriptableObjectCollection) then you create a collection using `ScriptableObject Collection/Collections/Audio Syntax/Create Unity Audio Tag Collection`, and you can create the tags from there.
+
+The benefit of this approach is that you can then access the tags from code as well.
+
+<img width="499" height="529" alt="image" src="https://github.com/user-attachments/assets/8a33cc8c-cf25-4667-9211-138944c7659c" />
+
+
+Otherwise you create individual tags using `Create > Audio > Tag`
+
+***
+
+You can assign tags to Audio Events via their configs, and then you can access these at runtime. This can be useful for debugging, for instance if you're looking to visualize a specific subset of audio to find something that's going wrong.
+
+<img width="406" height="314" alt="image" src="https://github.com/user-attachments/assets/f65eb3e9-9d12-4f0d-a92d-c916dc26bf86" />
 
 # How it wraps Unity's underlying system
 

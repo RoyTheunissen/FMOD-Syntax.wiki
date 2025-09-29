@@ -28,7 +28,7 @@ All of the settings that are relevant to `FMOD Syntax` are relevant to `Unity Au
 
 `Unity Audio Syntax` also has settings that unique to that system, and some of them are serialized references that need to be accessed at runtime. Because of that, `Unity Audio Syntax` has _its own settings file_ that **must be accessible via the Resources folder**. The _Setup Wizard_ guides you through the process of setting this up.
 
-<img width="644" height="715" alt="image" src="https://github.com/user-attachments/assets/ffd368b3-2dfb-4afd-b4ac-474ac9cae809" />
+<img width="650" height="783" alt="image" src="https://github.com/user-attachments/assets/a92d3a14-ba24-437e-bd98-74f06515f66e" />
 
 # General Workflow
 

@@ -98,3 +98,16 @@ Managing this is _up to you_. Please see the [Addressables documentation](https:
 # Generating code for accessing Audio Events
 
 Use the `Audio Syntax > Generate Audio Code` menu option and code will be generated in the specified folder / namespace that lets you access the Audio Events from code. See: [How To Use](https://github.com/RoyTheunissen/FMOD-Syntax/tree/feature/unity-audio-syntax-system#how-to-use) on the main Read Me file.
+
+# How it works
+
+When an Audio Event is played, a Playback instance is created which you can use to manipulate the playback of the audio (even a one-off may want to see some of its properties tweaked or to be stopped prematurely). This playback instance then requests an [Audio Source](https://docs.unity3d.com/6000.2/Documentation/Manual/class-AudioSource.html) from a pool, and its settings will be updated according to the specifications of the Playback instance. This means that you don't need to add a Game Object and an Audio Source component somewhere to your object's hierarchy every time you want to play a new kind of audio, because that's very cumbersome.
+
+The prefab that is used for pooled Audio Sources is specified in the Unity Audio Syntax Settings asset. You can make a copy of this prefab and tweak its spatialization settings to make sense for your game, as side-scrolling platformers, first person shooters and top down RPG's will all have very different expectations in terms of from how far you are expected to be able to hear sounds. If you specify a `Transform` from which the sound should come when playing an Audio Event, then the audio will be spatialized from that position. If you do not specify an origin then it is played back globally. Note that 
+
+Playback instances are automatically registered at the Audio Syntax System, and when you call `AudioSyntaxSystem.Update`, it checks if any playback instances are marked as not being necessary any more and then their resources are released and the playback instance is removed from the system.
+
+# Feature wishlist
+
+- More fine-grained control over spatialization (I would need to a design for how to approach this first)
+- Support 'Parameters' that you can use to drive certain Audio Event properties

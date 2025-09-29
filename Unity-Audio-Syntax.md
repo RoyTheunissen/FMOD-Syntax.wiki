@@ -79,9 +79,6 @@ If you follow this convention, and then select one or more Audio Clips, you can 
 
 # Loading Audio Events via Addressables
 
-> [!TIP]
-> If you intend to use Addressables to load groups of Audio Events, add the Addressables package _before_ setting up Audio Syntax. This way the Setup Wizard knows you intend to use the system and will guide you accordingly.
-
 Audio Syntax supports loading Audio Events via Addressables. This is a more scalable approach and is recommended for larger projects. The way Audio Event loading works is particularly relevant when playing Audio Events via code, because the Audio Event then needs to be loaded in some explicit way. Normally it would load this via `Resources`, but if you have the `Addressables` package in your project it will use that instead.
 
 The system will automatically cache Audio Event addresses in the Unity Audio Syntax Settings asset whenever you build your Addressables. This allows the system to know which Audio Event paths correspond to which address, and lets them be loaded asynchronously at runtime. This system works automatically, you don't need to do anything other than commit the Unity Audio Syntax Settings asset to version control too if you rebuild your Addressables.

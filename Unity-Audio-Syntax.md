@@ -5,6 +5,9 @@ Because of that, the `FMOD-Syntax` package is in the early stages of being updat
 
 Here's more information on how `Unity Audio Syntax` works and how its workflow differs from `FMOD Syntax`.
 
+> [!IMPORTANT]
+> `Audio Syntax` is not released yet. This wiki is being updated to prepare for its release.
+
 # Setup
 
 > [!WARNING]

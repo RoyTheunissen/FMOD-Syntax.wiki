@@ -35,6 +35,10 @@ All of the settings that are relevant to `FMOD Syntax` are relevant to `Unity Au
 
 <img width="650" height="783" alt="image" src="https://github.com/user-attachments/assets/a92d3a14-ba24-437e-bd98-74f06515f66e" />
 
+> [!TIP]
+
+If you are using [Scriptable Object Collection](https://github.com/brunomikoski/ScriptableObjectCollection) (which I highly recommend) you can make the management of Timeline Events and Tags easier. For tags you can also enable the optional `USE_COLLECTION_ITEM_PICKER_FOR_TAGS` scripting define symbol and then you can use a nice picker for the tags instead of the regular serialized field.
+
 # General Workflow
 
 - In `Unity Audio Syntax`, you define your Audio Events via `Scriptable Objects`. More info on that in [Defining Audio Events](#defining-audio-events)
@@ -101,7 +105,15 @@ Managing this is _up to you_. Please see the [Addressables documentation](https:
 
 Use the `Audio Syntax > Generate Audio Code` menu option and code will be generated in the specified folder / namespace that lets you access the Audio Events from code. See: [How To Use](https://github.com/RoyTheunissen/FMOD-Syntax/tree/feature/unity-audio-syntax-system#how-to-use) on the main Read Me file.
 
-# How it works
+# Timeline Events
+
+TO DO
+
+# Tags
+
+
+
+# How it wraps Unity's underlying system
 
 When an Audio Event is played, a Playback instance is created which you can use to manipulate the playback of the audio (even a one-off may want to see some of its properties tweaked or to be stopped prematurely). This playback instance then requests an [Audio Source](https://docs.unity3d.com/6000.2/Documentation/Manual/class-AudioSource.html) from a pool, and its settings will be updated according to the specifications of the Playback instance. This means that you don't need to add a Game Object and an Audio Source component somewhere to your object's hierarchy every time you want to play a new kind of audio, because that's very cumbersome.
 

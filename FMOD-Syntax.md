@@ -1,3 +1,5 @@
+# Introduction
+
 This project was originally just a wrapper for FMOD Syntax, to be able to access events and parameters in a strongly-typed way. It's since evolved to also support the same kind of workflow for Unity's own audio solution.
 
 > [!IMPORTANT]

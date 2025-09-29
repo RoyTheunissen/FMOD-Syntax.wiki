@@ -18,6 +18,9 @@ Here's more information on how `Unity Audio Syntax` works and how its workflow d
 >
 > Specifying that you are using the Unity Audio Syntax system makes this fallback code go away. This is slightly inconvenient for new non-FMOD users, but will save a great deal of hassle for the original userbase, and it seems only fair to prioritize them over new users, at least for a while.
 
+> [!TIP]
+> If you intend to use Addressables, it's best to install the package before running the Setup Wizard, then it will keep in mind that you are using Addressables.
+
 There is one unified setup flow for `Audio Syntax`, and it will let you decide whether to use `FMOD Syntax`, `Unity Audio Syntax`, or both.
 
 Access the _Setup Wizard_ via the `Audio Syntax > Setup Wizard` menu.

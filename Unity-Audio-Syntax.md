@@ -36,8 +36,7 @@ All of the settings that are relevant to `FMOD Syntax` are relevant to `Unity Au
 <img width="650" height="783" alt="image" src="https://github.com/user-attachments/assets/a92d3a14-ba24-437e-bd98-74f06515f66e" />
 
 > [!TIP]
-
-If you are using [Scriptable Object Collection](https://github.com/brunomikoski/ScriptableObjectCollection) (which I highly recommend) you can make the management of Timeline Events and Tags easier. For tags you can also enable the optional `USE_COLLECTION_ITEM_PICKER_FOR_TAGS` scripting define symbol and then you can use a nice picker for the tags instead of the regular serialized field.
+> If you are using [Scriptable Object Collection](https://github.com/brunomikoski/ScriptableObjectCollection) (which I highly recommend) you can make the management of [Timeline Events](#timeline-events) and [Tags](#tags) easier. For tags you can also enable the optional `USE_COLLECTION_ITEM_PICKER_FOR_TAGS` scripting define symbol and then you can use a nice picker for the tags instead of the regular serialized field.
 
 # General Workflow
 

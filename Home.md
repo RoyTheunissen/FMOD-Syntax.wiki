@@ -1,5 +1,7 @@
 > [!IMPORTANT]
-> This wiki is here to prepare for the upcoming release of `Audio Syntax`. For now, please use the Readme file as the official documentation.
+> This wiki is here to prepare for the upcoming release of `Audio Syntax`.
+> 
+> For now, please use the Readme file as the official documentation.
 
 Welcome to the Audio Syntax wiki!
 

@@ -156,3 +156,4 @@ Playback instances are automatically registered at the Audio Syntax System, and 
 
 - More fine-grained control over spatialization (if you need this feature, please suggest how to approach it)
 - Support 'Parameters' that you can use to drive certain Audio Event properties
+- Better audio preview that also takes pitch and volume into consideration (would probably have to circumvent Unity entirely for audio playback)

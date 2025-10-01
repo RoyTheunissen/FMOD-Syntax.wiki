@@ -126,7 +126,7 @@ This is useful when you want to make certain things happen in synch with the aud
 # Tags
 
 > [!TIP]
-> It's highly recommended that you use [Scriptable Object Collection](https://github.com/brunomikoski/ScriptableObjectCollection) to manage your Scriptable Object assets. For tags you can also enable the optional `USE_COLLECTION_ITEM_PICKER_FOR_TAGS` scripting define symbol and then you can use a nice picker for the tags instead of the regular serialized field.
+> It's highly recommended that you use [Scriptable Object Collection](https://github.com/brunomikoski/ScriptableObjectCollection) to manage your Scriptable Object assets. For tags you can also enable the optional `USE_COLLECTION_ITEM_PICKER_FOR_TAGS` scripting define symbol and then you can use a nice picker for the tags instead of the regular serialized field. The Setup Wizard helps do this for you if Scriptable Object Collection was detected in your project.
 
 
 If you use [Scriptable Object Collection](https://github.com/brunomikoski/ScriptableObjectCollection) then you create a collection using `ScriptableObject Collection/Collections/Audio Syntax/Create Unity Audio Tag Collection`, and you can create the tags from there.

@@ -7,6 +7,6 @@ Welcome to the Audio Syntax wiki!
 
 General information is available in the Readme file, and system-specific information can be found on these wiki pages:
 
-[FMOD Syntax](../FMOD-Syntax)
+[FMOD Syntax](FMOD-Syntax)
 
-[Unity Audio Syntax](../Unity-Audio-Syntax)
+[Unity Audio Syntax](Unity-Audio-Syntax)

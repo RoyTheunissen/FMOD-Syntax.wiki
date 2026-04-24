@@ -13,8 +13,6 @@ If you then run `Audio Syntax > Setup Wizard`, it will guide you through the ste
 
 If something goes wrong during the upgrade process you can consult the changes that need to be made in your project below. Please also create an [issue](../../issues) if this happens.
 
-Please use the Setup Wizard located at `Audio Syntax > Setup Wizard` which will guide you through the process of upgrading to new versions of the package.
-
 Here's the most important changes that were made that you should be taking into account
 
 - The namespace was updated from `RoyTheunissen.FMODSyntax` to `RoyTheunissen.AudioSyntax`

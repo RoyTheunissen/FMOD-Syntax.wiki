@@ -11,7 +11,7 @@ If your project previously used FMOD Syntax and you would like to upgrade to Aud
 
 If you then run `Audio Syntax > Setup Wizard`, it will guide you through the steps required to switch to Audio Syntax (which it can do for you automatically). After this succeeds, you can remove the original FMOD Syntax package.
 
-If something goes wrong during the upgrade process you can consult the changes that need to be made in your project below. Please also create an [issue](../../issues) if this happens.
+If something goes wrong during the upgrade process you can consult the changes that need to be made in your project below. Please also create an [issue](../issues) if this happens.
 
 Here's the most important changes that were made that you should be taking into account
 
